@@ -10,8 +10,11 @@ services:
 
     stdin_open: true
     tty: true
+    
+    environment:
+      - DISPLAY=${DISPLAY}
 
     volumes:
-      - ../:/workspace
+      - /tmp/.X11-unix:/tmp/.X11-unix
 
     working_dir: /workspace
