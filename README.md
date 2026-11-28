@@ -26,6 +26,10 @@ Desarrollar una plataforma ASV modular basada en ROS 2 que permita integrar simu
     ├── asv_comms
     ├── asv_control
     └── asv_description
+    └── asv_hardware
+    └── asv_interfaces
+    └── asv_perception
+    └── asv_simulation
 ```
 
 ### Paquetes ROS 2
@@ -36,6 +40,10 @@ Desarrollar una plataforma ASV modular basada en ROS 2 que permita integrar simu
 | asv_comms | Comunicaciones y arquitectura ROS 2 |
 | asv_control | Control y navegación |
 | asv_description | Descripción y simulación del ASV |
+| asv_hardware | Drivers e interfaces con hardware real |
+| asv_interfaces | Definición de mensajes, servicios y acciones personalizados |
+| asv_perception | Procesamiento de sensores, detección de obstáculos, fusión sensorial y localización |
+| asv_simulation | Entornos de simulación, Gazebo, mundos, sensores simulados y pruebas virtuales |
 
 ---
 
